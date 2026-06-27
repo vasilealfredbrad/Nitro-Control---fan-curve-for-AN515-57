@@ -1,0 +1,14 @@
+[Unit]
+Description=Nitro Control - daemon control ventilatoare (curbă/manual/auto)
+After=multi-user.target
+ConditionPathExists=/sys/devices/platform/acer-wmi
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/nitro-control/nitro_daemon.py
+Restart=always
+RestartSec=3
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

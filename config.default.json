@@ -1,0 +1,12 @@
+{
+  "mode": "auto",
+  "manual": { "cpu": 50, "gpu": 50 },
+  "curve": [
+    { "temp": 50, "speed": 0 },
+    { "temp": 60, "speed": 40 },
+    { "temp": 70, "speed": 65 },
+    { "temp": 80, "speed": 85 },
+    { "temp": 90, "speed": 100 }
+  ],
+  "poll": 2
+}
